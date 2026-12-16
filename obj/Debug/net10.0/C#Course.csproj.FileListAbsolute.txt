@@ -1,0 +1,14 @@
+E:\VSProjs\C#Course\bin\Debug\net10.0\C#Course.exe
+E:\VSProjs\C#Course\bin\Debug\net10.0\C#Course.deps.json
+E:\VSProjs\C#Course\bin\Debug\net10.0\C#Course.runtimeconfig.json
+E:\VSProjs\C#Course\bin\Debug\net10.0\C#Course.dll
+E:\VSProjs\C#Course\bin\Debug\net10.0\C#Course.pdb
+E:\VSProjs\C#Course\obj\Debug\net10.0\C#Course.GeneratedMSBuildEditorConfig.editorconfig
+E:\VSProjs\C#Course\obj\Debug\net10.0\C#Course.AssemblyInfoInputs.cache
+E:\VSProjs\C#Course\obj\Debug\net10.0\C#Course.AssemblyInfo.cs
+E:\VSProjs\C#Course\obj\Debug\net10.0\C#Course.csproj.CoreCompileInputs.cache
+E:\VSProjs\C#Course\obj\Debug\net10.0\C#Course.dll
+E:\VSProjs\C#Course\obj\Debug\net10.0\refint\C#Course.dll
+E:\VSProjs\C#Course\obj\Debug\net10.0\C#Course.pdb
+E:\VSProjs\C#Course\obj\Debug\net10.0\C#Course.genruntimeconfig.cache
+E:\VSProjs\C#Course\obj\Debug\net10.0\ref\C#Course.dll
